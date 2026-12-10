@@ -1,5 +1,9 @@
 # Änderungen
 
+## Modbus V9 – 2026-12-10
+
+- Werkzeuge fortlaufend sortiert; Telegramm-Analysator an Position 10, Inbetriebnahme-Checkliste stets zuletzt. Navigation angepasst.
+
 ## Portal 0.1.1 – 2026-12-10
 
 - Versionsstand und Datum für Portal und verfügbare Labs auf der Startseite anzeigen; Link zur Änderungshistorie.
