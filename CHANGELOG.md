@@ -1,5 +1,12 @@
 # Änderungen
 
+## Portal 0.1.2 – 2026-12-10
+
+- Nur verfügbare Fachbereiche auf der Startseite anzeigen.
+- Versionsnummer und Änderungsdatum direkt aus der jeweiligen Lab-Unterseite laden; keine doppelte Versionspflege mehr.
+- Modbus V9 erhält eigene Release-Metadaten und sichtbaren Versionsstand; fachliche Werkzeuge unverändert.
+- Bei nicht abrufbaren Metadaten neutralen Hinweis anzeigen (z. B. lokale file://-Nutzung).
+
 ## Modbus V9 – 2026-12-10
 
 - Werkzeuge fortlaufend sortiert; Telegramm-Analysator an Position 10, Inbetriebnahme-Checkliste stets zuletzt. Navigation angepasst.
