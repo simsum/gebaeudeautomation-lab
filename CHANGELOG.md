@@ -1,5 +1,9 @@
 # Änderungen
 
+## Portal 0.1.1 – 2026-12-10
+
+- Versionsstand und Datum für Portal und verfügbare Labs auf der Startseite anzeigen; Link zur Änderungshistorie.
+- Versionspflege in den Entwicklungsrichtlinien festgelegt.
 ## Unveröffentlicht
 
 - Interaktiver Modbus-Telegramm-Analysator für RTU und TCP mit Log-Import, farbigen Feldern, CRC16/MBAP-Prüfung, Register-/Bitdaten und Anfrage-Antwort-Vergleich.

@@ -8,3 +8,4 @@
 - Änderungen in separaten Branches mit Pull Requests vornehmen; bestehende Funktionen erhalten.
 - Keine Zugangsdaten oder personenbezogenen Projektdaten veröffentlichen.
 - Änderungen im CHANGELOG dokumentieren.
+- Bei jeder Änderung eines Labs dessen Versionsnummer und Stand (Datum der Änderung, nicht Aufrufdatum) auf der Portal-Startseite aktualisieren. Portal-Version und Stand bei Portaländerungen aktualisieren; geplante Labs erhalten keine Versionsnummer. Versionsangaben und CHANGELOG im selben Pull Request pflegen.
