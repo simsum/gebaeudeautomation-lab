@@ -4,6 +4,10 @@
 
 - Versionsstand und Datum für Portal und verfügbare Labs auf der Startseite anzeigen; Link zur Änderungshistorie.
 - Versionspflege in den Entwicklungsrichtlinien festgelegt.
+## Unveröffentlicht
+
+- Interaktiver Modbus-Telegramm-Analysator für RTU und TCP mit Log-Import, farbigen Feldern, CRC16/MBAP-Prüfung, Register-/Bitdaten und Anfrage-Antwort-Vergleich.
+- Zehn programmatische Referenzprüfungen erfolgreich; vollständiger Browsertest offen.
 
 ## 0.1
 
