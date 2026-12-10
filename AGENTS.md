@@ -8,3 +8,4 @@
 - Änderungen in separaten Branches mit Pull Requests vornehmen; bestehende Funktionen erhalten.
 - Keine Zugangsdaten oder personenbezogenen Projektdaten veröffentlichen.
 - Änderungen im CHANGELOG dokumentieren.
+- Interaktive Werkzeuge in aufsteigender, lückenloser Reihenfolge nummerieren. Die Inbetriebnahme-Checkliste steht immer als letztes Werkzeug; neue Werkzeuge davor einfügen und Nummerierung sowie Navigation entsprechend aktualisieren.
